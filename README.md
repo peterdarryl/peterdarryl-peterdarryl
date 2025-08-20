@@ -1,1 +1,3 @@
-# peterdarryl-peterdarryl
+I’m currently training as an NLP Engineer and Data Scientist, with a passion for uncovering insights from text and data. My top skills include working with large language models, text data analysis, data preprocessing, data visualization, exploratory data analysis, topic modeling, and sentiment analysis. 
+I enjoy tackling challenges—whether it’s solving complex data puzzles or playing actual puzzles in my free time.
+Fun fact: I speak 6 languages (4 fluently, 2 at a basic level)! Outside of tech, you’ll find me singing, playing acoustic guitar, or going for runs in the morning or evening. Connect with me on LinkedIn: www.linkedin.com/in/peterdarryl.
